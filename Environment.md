@@ -1,7 +1,7 @@
 Island?
 
 ## Lazy river
-Contains water [[creatures|animals]].
+Contains water [[creatures|animals#water]].
  ### Bridges
  ### Boats
  ### Swimming
