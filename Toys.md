@@ -10,3 +10,8 @@
  ### Baseball
  ### Tether ball
  ### Darts
+
+## Super Powers
+ ### Cape
+  * Put on to fly
+ ### Some kind of goggles
