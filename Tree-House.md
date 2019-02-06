@@ -1,4 +1,8 @@
 ## Ladder
 ## Bases
+ * Gondolas
+ * Bridges
 ## Floors
-## Gondolas
+ * Stairs
+ * Elevator (glass?)
+
