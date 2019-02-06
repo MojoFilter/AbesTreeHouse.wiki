@@ -12,6 +12,10 @@
  ### Darts
 
 ## Super Powers
- ### Cape
-  * Put on to fly
- ### Some kind of goggles
+ Super powers can be granted by using items.
+ ### Flying
+  * Cape
+ ### Super Vision
+  * Goggles
+ ### Speed
+  * Holdable feather?
